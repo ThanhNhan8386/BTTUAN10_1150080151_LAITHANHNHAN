@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T14:54:56 ICT" name="API Schema Testing Suite" finished-at="2026-03-24T14:55:00 ICT" duration-ms="4141">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T14:54:56 ICT" name="User Schema Tests" finished-at="2026-03-24T14:55:00 ICT" duration-ms="4141">
+      <class name="com.example.tests.UserSchemaTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.example.tests.UserSchemaTest@30ee2816]" started-at="2026-03-24T14:54:56 ICT" name="setUp" finished-at="2026-03-24T14:54:56 ICT" duration-ms="526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreatePostSchema()[pri:0, instance:com.example.tests.UserSchemaTest@30ee2816]" started-at="2026-03-24T14:54:56 ICT" name="testCreatePostSchema" description="Validate create post schema for POST /posts" finished-at="2026-03-24T14:54:58 ICT" duration-ms="1721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePostSchema -->
+        <test-method signature="testCreatePostSchemaInvalidDemo()[pri:0, instance:com.example.tests.UserSchemaTest@30ee2816]" started-at="2026-03-24T14:54:58 ICT" name="testCreatePostSchemaInvalidDemo" description="Demo test that should fail - invalid schema validation" finished-at="2026-03-24T14:54:59 ICT" duration-ms="782" status="PASS">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Response body doesn't match expectation.
+Expected: The content to match the given JSON schema.
+error: object has missing required properties (["token"])
+    level: "error"
+    schema: {"loadingURI":"file:/D:/lab10/bai3/target/test-classes/schemas/create-user-schema-invalid-demo.json#","pointer":""}
+    instance: {"pointer":""}
+    domain: "validation"
+    keyword: "required"
+    required: ["body","id","title","token","userId"]
+    missing: ["token"]
+
+  Actual: {
+  "title": "Test Post Title",
+  "body": "This is a test post body content",
+  "userId": 1,
+  "id": 101
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Response body doesn't match expectation.
+Expected: The content to match the given JSON schema.
+error: object has missing required properties (["token"])
+    level: "error"
+    schema: {"loadingURI":"file:/D:/lab10/bai3/target/test-classes/schemas/create-user-schema-invalid-demo.json#","pointer":""}
+    instance: {"pointer":""}
+    domain: "validation"
+    keyword: "required"
+    required: ["body","id","title","token","userId"]
+    missing: ["token"]
+
+  Actual: {
+  "title": "Test Post Title",
+  "body": "This is a test post body content",
+  "userId": 1,
+  "id": 101
+}
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+at io.restassured.internal.ResponseSpecificationImpl.body(ResponseSpecificationImpl.groovy:107)
+at io.restassured.internal.ValidatableResponseOptionsImpl.body(ValidatableResponseOptionsImpl.java:238)
+at com.example.tests.UserSchemaTest.testCreatePostSchemaInvalidDemo(UserSchemaTest.java:69)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePostSchemaInvalidDemo -->
+        <test-method signature="testGetSingleUserSchema()[pri:0, instance:com.example.tests.UserSchemaTest@30ee2816]" started-at="2026-03-24T14:54:59 ICT" name="testGetSingleUserSchema" description="Validate single user schema for GET /users/1" finished-at="2026-03-24T14:54:59 ICT" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUserSchema -->
+        <test-method signature="testGetSingleUserWithFieldValidation()[pri:0, instance:com.example.tests.UserSchemaTest@30ee2816]" started-at="2026-03-24T14:54:59 ICT" name="testGetSingleUserWithFieldValidation" description="Additional validation - check specific field values" finished-at="2026-03-24T14:55:00 ICT" duration-ms="697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUserWithFieldValidation -->
+        <test-method signature="testGetUsersListSchema()[pri:0, instance:com.example.tests.UserSchemaTest@30ee2816]" started-at="2026-03-24T14:55:00 ICT" name="testGetUsersListSchema" description="Validate user list schema for GET /users" finished-at="2026-03-24T14:55:00 ICT" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUsersListSchema -->
+      </class> <!-- com.example.tests.UserSchemaTest -->
+    </test> <!-- User Schema Tests -->
+  </suite> <!-- API Schema Testing Suite -->
+</testng-results>

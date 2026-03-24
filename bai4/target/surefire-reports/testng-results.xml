@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T15:16:18 ICT" name="JSONPlaceholder API Test Suite" finished-at="2026-03-24T15:16:25 ICT" duration-ms="7385">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T15:16:18 ICT" name="User API Tests" finished-at="2026-03-24T15:16:25 ICT" duration-ms="7385">
+      <class name="com.reqres.api.tests.AuthApiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:18 ICT" name="setUp" finished-at="2026-03-24T15:16:19 ICT" duration-ms="786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserMissingName()[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:19 ICT" name="testCreateUserMissingName" finished-at="2026-03-24T15:16:22 ICT" duration-ms="2755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserMissingName -->
+        <test-method signature="testCreateUserScenarios(java.lang.String,java.lang.String,int,java.lang.String)[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:22 ICT" name="testCreateUserScenarios" data-provider="userScenarios" finished-at="2026-03-24T15:16:22 ICT" duration-ms="409" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John Doe]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[john@example.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[201]]>
+              </value>
+            </param>
+            <param index="3">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserScenarios -->
+        <test-method signature="testCreateUserScenarios(java.lang.String,java.lang.String,int,java.lang.String)[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:22 ICT" name="testCreateUserScenarios" data-provider="userScenarios" finished-at="2026-03-24T15:16:22 ICT" duration-ms="407" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Jane Smith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[201]]>
+              </value>
+            </param>
+            <param index="3">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserScenarios -->
+        <test-method signature="testCreateUserScenarios(java.lang.String,java.lang.String,int,java.lang.String)[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:22 ICT" name="testCreateUserScenarios" data-provider="userScenarios" finished-at="2026-03-24T15:16:23 ICT" duration-ms="410" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[empty@example.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[201]]>
+              </value>
+            </param>
+            <param index="3">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserScenarios -->
+        <test-method signature="testCreateUserScenarios(java.lang.String,java.lang.String,int,java.lang.String)[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:23 ICT" name="testCreateUserScenarios" data-provider="userScenarios" finished-at="2026-03-24T15:16:23 ICT" duration-ms="401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Test User]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test@example.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[201]]>
+              </value>
+            </param>
+            <param index="3">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserScenarios -->
+        <test-method signature="testCreateUserScenarios(java.lang.String,java.lang.String,int,java.lang.String)[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:23 ICT" name="testCreateUserScenarios" data-provider="userScenarios" finished-at="2026-03-24T15:16:24 ICT" duration-ms="389" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin@example.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[201]]>
+              </value>
+            </param>
+            <param index="3">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserScenarios -->
+        <test-method signature="testCreateUserSuccess()[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:24 ICT" name="testCreateUserSuccess" finished-at="2026-03-24T15:16:24 ICT" duration-ms="428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserSuccess -->
+        <test-method signature="testGetUserNotFound()[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:24 ICT" name="testGetUserNotFound" finished-at="2026-03-24T15:16:24 ICT" duration-ms="224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserNotFound -->
+        <test-method signature="testGetUserSuccess()[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:24 ICT" name="testGetUserSuccess" finished-at="2026-03-24T15:16:25 ICT" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserSuccess -->
+        <test-method signature="testUpdateUserSuccess()[pri:0, instance:com.reqres.api.tests.AuthApiTest@15c43bd9]" started-at="2026-03-24T15:16:25 ICT" name="testUpdateUserSuccess" finished-at="2026-03-24T15:16:25 ICT" duration-ms="852" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserSuccess -->
+      </class> <!-- com.reqres.api.tests.AuthApiTest -->
+    </test> <!-- User API Tests -->
+  </suite> <!-- JSONPlaceholder API Test Suite -->
+</testng-results>

@@ -1,0 +1,4 @@
+com\example\base\ApiBaseTest.class
+com\example\tests\DebugTest.class
+com\example\tests\JsonPlaceholderTest.class
+com\example\tests\UserSchemaTest.class

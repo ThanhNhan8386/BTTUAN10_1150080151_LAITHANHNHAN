@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="8.045" tests="10" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\lab10\bai4\target\test-classes;D:\lab10\bai4\target\classes;C:\Users\pngta\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\pngta\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\pngta\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\pngta\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\pngta\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\pngta\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\pngta\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\pngta\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\pngta\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\pngta\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\pngta\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\pngta\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\pngta\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\pngta\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\pngta\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\pngta\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\pngta\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\pngta\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\pngta\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\pngta\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\pngta\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\pngta\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Saigon"/>
+    <property name="user.country.format" value="VN"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\pngta\AppData\Local\Temp\surefire14275286882888910999\surefirebooter-20260324151617512_3.jar C:\Users\pngta\AppData\Local\Temp\surefire14275286882888910999 2026-03-24T15-16-17_349-jvmRun1 surefire-20260324151617512_1tmp surefire_0-20260324151617512_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\lab10\bai4\target\test-classes;D:\lab10\bai4\target\classes;C:\Users\pngta\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\pngta\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\pngta\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\pngta\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\pngta\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\pngta\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\pngta\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\pngta\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\pngta\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\pngta\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\pngta\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\pngta\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\pngta\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\pngta\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\pngta\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\pngta\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\pngta\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\pngta\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\pngta\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\pngta\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\pngta\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\pngta\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\pngta"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\lab10\bai4"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\pngta\AppData\Local\Temp\surefire14275286882888910999\surefirebooter-20260324151617512_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+10-LTS"/>
+    <property name="user.name" value="pngta"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.9+10"/>
+    <property name="localRepository" value="C:\Users\pngta\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\pngta\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="D:\lab10\bai4"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="user.language.format" value="vi"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Users\pngta\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\pngta\.dotnet\tools;C:\apache-maven-3.9.12\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.9+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testCreateUserMissingName" classname="com.reqres.api.tests.AuthApiTest" time="2.755">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://jsonplaceholder.typicode.com/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "john@example.com"
+}
+HTTP/1.1 201 Created
+Date: Tue, 24 Mar 2026 08:16:21 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 45
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"2d-zDepgL0w7DDCCecYnZXOXU1Ll20"
+expires: -1
+location: https://jsonplaceholder.typicode.com/users/11
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=GUM%2B8n0UTwODsdx%2F3U73VlxBfyRkMWLd0aZWl0USmPU%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340181"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=GUM%2B8n0UTwODsdx%2F3U73VlxBfyRkMWLd0aZWl0USmPU%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340181"
+Server: cloudflare
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 999
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+CF-RAY: 9e143bb57ed00474-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "email": "john@example.com",
+    "id": 11
+}
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testCreateUserScenarios[John Doe, john@example.com, 201, null](1)" classname="com.reqres.api.tests.AuthApiTest" time="0.413">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://jsonplaceholder.typicode.com/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Doe",
+    "email": "john@example.com"
+}
+HTTP/1.1 201 Created
+Date: Tue, 24 Mar 2026 08:16:22 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 67
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"43-iv+zGbP9dMgXHuo+euFZMKacl6Q"
+expires: -1
+location: https://jsonplaceholder.typicode.com/users/11
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=gLEnLAVD6zgJMlh17HIWKhRwLe9FXR0boxiS5sIub%2Bo%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340182"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=gLEnLAVD6zgJMlh17HIWKhRwLe9FXR0boxiS5sIub%2Bo%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340182"
+Server: cloudflare
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 998
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+CF-RAY: 9e143bbc29765de3-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "name": "John Doe",
+    "email": "john@example.com",
+    "id": 11
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserScenarios[Jane Smith, , 201, null](2)" classname="com.reqres.api.tests.AuthApiTest" time="0.405">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://jsonplaceholder.typicode.com/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Jane Smith"
+}
+HTTP/1.1 201 Created
+Date: Tue, 24 Mar 2026 08:16:23 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 38
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"26-xSXckVVk30HoZgInYndNO6hXKHI"
+expires: -1
+location: https://jsonplaceholder.typicode.com/users/11
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=gLEnLAVD6zgJMlh17HIWKhRwLe9FXR0boxiS5sIub%2Bo%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340182"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=gLEnLAVD6zgJMlh17HIWKhRwLe9FXR0boxiS5sIub%2Bo%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340182"
+Server: cloudflare
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 997
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+CF-RAY: 9e143bbeda829b44-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "name": "Jane Smith",
+    "id": 11
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserScenarios[, empty@example.com, 201, null](3)" classname="com.reqres.api.tests.AuthApiTest" time="0.413">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://jsonplaceholder.typicode.com/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "empty@example.com"
+}
+HTTP/1.1 201 Created
+Date: Tue, 24 Mar 2026 08:16:23 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 46
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"2e-HYipmQI26caCfcGprJpNpurPtPw"
+expires: -1
+location: https://jsonplaceholder.typicode.com/users/11
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=8F1uIwR%2F8I4HKZrNqyMkrNh95oUq5k5f4%2FuLdRBDLno%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340183"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=8F1uIwR%2F8I4HKZrNqyMkrNh95oUq5k5f4%2FuLdRBDLno%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340183"
+Server: cloudflare
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 996
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+CF-RAY: 9e143bc16a8d714f-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "email": "empty@example.com",
+    "id": 11
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserScenarios[Test User, test@example.com, 201, null](4)" classname="com.reqres.api.tests.AuthApiTest" time="0.401">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://jsonplaceholder.typicode.com/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Test User",
+    "email": "test@example.com"
+}
+HTTP/1.1 201 Created
+Date: Tue, 24 Mar 2026 08:16:23 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 68
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"44-lA30VfBMdIC9uwjeMy3leQtMor4"
+expires: -1
+location: https://jsonplaceholder.typicode.com/users/11
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=8F1uIwR%2F8I4HKZrNqyMkrNh95oUq5k5f4%2FuLdRBDLno%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340183"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=8F1uIwR%2F8I4HKZrNqyMkrNh95oUq5k5f4%2FuLdRBDLno%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340183"
+Server: cloudflare
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 995
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+CF-RAY: 9e143bc3ead75dd8-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "name": "Test User",
+    "email": "test@example.com",
+    "id": 11
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserScenarios[Admin, admin@example.com, 201, null](5)" classname="com.reqres.api.tests.AuthApiTest" time="0.386">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://jsonplaceholder.typicode.com/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Admin",
+    "email": "admin@example.com"
+}
+HTTP/1.1 201 Created
+Date: Tue, 24 Mar 2026 08:16:24 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 65
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"41-ToMyHMkPRwBFVZKQbmmGlQXyyMY"
+expires: -1
+location: https://jsonplaceholder.typicode.com/users/11
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Nqj2Tp%2FsjQTMyRKjW66OuT0ApT3yFUwZZGzZcFbqGiE%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340184"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=Nqj2Tp%2FsjQTMyRKjW66OuT0ApT3yFUwZZGzZcFbqGiE%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340184"
+Server: cloudflare
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 994
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+CF-RAY: 9e143bc65b358548-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "name": "Admin",
+    "email": "admin@example.com",
+    "id": 11
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testCreateUserSuccess" classname="com.reqres.api.tests.AuthApiTest" time="0.428">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://jsonplaceholder.typicode.com/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "John Doe",
+    "email": "john@example.com"
+}
+HTTP/1.1 201 Created
+Date: Tue, 24 Mar 2026 08:16:24 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 67
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"43-iv+zGbP9dMgXHuo+euFZMKacl6Q"
+expires: -1
+location: https://jsonplaceholder.typicode.com/users/11
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=Nqj2Tp%2FsjQTMyRKjW66OuT0ApT3yFUwZZGzZcFbqGiE%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340184"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=Nqj2Tp%2FsjQTMyRKjW66OuT0ApT3yFUwZZGzZcFbqGiE%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340184"
+Server: cloudflare
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 993
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+CF-RAY: 9e143bc8dfe51fac-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "name": "John Doe",
+    "email": "john@example.com",
+    "id": 11
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testGetUserNotFound" classname="com.reqres.api.tests.AuthApiTest" time="0.23">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://jsonplaceholder.typicode.com/users/999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 404 Not Found
+Date: Tue, 24 Mar 2026 08:16:24 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 2
+Connection: keep-alive
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+expires: -1
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=uVXagJ6JL0bjuZHBgd97OrGsTAOyKGupCjOk4qWcgwo%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774316399"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=uVXagJ6JL0bjuZHBgd97OrGsTAOyKGupCjOk4qWcgwo%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774316399"
+Server: cloudflare
+vary: Origin, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 999
+x-ratelimit-reset: 1774316418
+Age: 23785
+cf-cache-status: HIT
+CF-RAY: 9e143bcbbfd020ee-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testGetUserSuccess" classname="com.reqres.api.tests.AuthApiTest" time="0.259">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://jsonplaceholder.typicode.com/users/1
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Tue, 24 Mar 2026 08:16:25 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
+expires: -1
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=hh1VJKEvr2m84vp9808m8R7gFDWRgigx5jIbUSiZaZw%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1773279248"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=hh1VJKEvr2m84vp9808m8R7gFDWRgigx5jIbUSiZaZw%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1773279248"
+Server: cloudflare
+vary: Origin, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 996
+x-ratelimit-reset: 1773279295
+Age: 23596
+cf-cache-status: HIT
+Content-Encoding: gzip
+CF-RAY: 9e143bcd0fdfdd59-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "address": {
+        "street": "Kulas Light",
+        "suite": "Apt. 556",
+        "city": "Gwenborough",
+        "zipcode": "92998-3874",
+        "geo": {
+            "lat": "-37.3159",
+            "lng": "81.1496"
+        }
+    },
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "company": {
+        "name": "Romaguera-Crona",
+        "catchPhrase": "Multi-layered client-server neural-net",
+        "bs": "harness real-time e-markets"
+    }
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testUpdateUserSuccess" classname="com.reqres.api.tests.AuthApiTest" time="0.852">
+    <system-out><![CDATA[Request method:	PUT
+Request URI:	https://jsonplaceholder.typicode.com/users/1
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				User-Agent=reqres-qa-tests/1.0
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Updated Name",
+    "email": "updated@example.com"
+}
+HTTP/1.1 200 OK
+Date: Tue, 24 Mar 2026 08:16:26 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-credentials: true
+Cache-Control: no-cache
+etag: W/"49-vu97UR71QR/ViChj20FKvTuARyo"
+expires: -1
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+pragma: no-cache
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=AdJKzPmfzcVzcbMu86yj42VFF8d2cImmZniXeqsk4BQ%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1774340185"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=AdJKzPmfzcVzcbMu86yj42VFF8d2cImmZniXeqsk4BQ%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1774340185"
+Server: cloudflare
+vary: Origin, Accept-Encoding
+via: 2.0 heroku-router
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 992
+x-ratelimit-reset: 1774340238
+cf-cache-status: DYNAMIC
+Content-Encoding: gzip
+CF-RAY: 9e143bceabe0107d-HKG
+alt-svc: h3=":443"; ma=86400
+
+{
+    "name": "Updated Name",
+    "email": "updated@example.com",
+    "id": 1
+}
+]]></system-out>
+  </testcase>
+</testsuite>

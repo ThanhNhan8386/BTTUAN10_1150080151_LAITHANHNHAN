@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T13:15:51 ICT" name="JSONPlaceholder API Test Suite" finished-at="2026-03-24T13:15:55 ICT" duration-ms="3540">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T13:15:51 ICT" name="JSONPlaceholder User API Tests" finished-at="2026-03-24T13:15:55 ICT" duration-ms="3540">
+      <class name="com.apitest.tests.JsonPlaceholderUserApiTest">
+        <test-method is-config="true" signature="setupApiBase()[pri:0, instance:com.apitest.tests.JsonPlaceholderUserApiTest@4c9f8c13]" started-at="2026-03-24T13:15:51 ICT" name="setupApiBase" finished-at="2026-03-24T13:15:52 ICT" duration-ms="582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupApiBase -->
+        <test-method signature="test1_getAllUsers()[pri:0, instance:com.apitest.tests.JsonPlaceholderUserApiTest@4c9f8c13]" started-at="2026-03-24T13:15:52 ICT" name="test1_getAllUsers" finished-at="2026-03-24T13:15:54 ICT" duration-ms="2187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1_getAllUsers -->
+        <test-method signature="test2_validateUserStructure()[pri:0, instance:com.apitest.tests.JsonPlaceholderUserApiTest@4c9f8c13]" started-at="2026-03-24T13:15:54 ICT" name="test2_validateUserStructure" finished-at="2026-03-24T13:15:54 ICT" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2_validateUserStructure -->
+        <test-method signature="test3_getUserById1()[pri:0, instance:com.apitest.tests.JsonPlaceholderUserApiTest@4c9f8c13]" started-at="2026-03-24T13:15:54 ICT" name="test3_getUserById1" finished-at="2026-03-24T13:15:54 ICT" duration-ms="314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3_getUserById1 -->
+        <test-method signature="test4_getUserNotFound()[pri:0, instance:com.apitest.tests.JsonPlaceholderUserApiTest@4c9f8c13]" started-at="2026-03-24T13:15:54 ICT" name="test4_getUserNotFound" finished-at="2026-03-24T13:15:55 ICT" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test4_getUserNotFound -->
+      </class> <!-- com.apitest.tests.JsonPlaceholderUserApiTest -->
+    </test> <!-- JSONPlaceholder User API Tests -->
+  </suite> <!-- JSONPlaceholder API Test Suite -->
+</testng-results>
